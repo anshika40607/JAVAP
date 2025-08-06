@@ -38,7 +38,5 @@ public class DateTimeExmple
         
         LocalDate date2 = LocalDate.of(1947,8,15);
     System.out.println("the independece day of India :"+date2);
-    
-        
   }
 }
